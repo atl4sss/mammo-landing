@@ -40,3 +40,120 @@
 .read-the-docs {
   color: #888;
 }
+/* mobile menu overlay */
+.navBackdrop{
+  position:fixed;
+  inset:0;
+  background: rgba(0,0,0,.35);
+  backdrop-filter: blur(6px);
+  z-index:49;
+}
+
+@media (max-width: 880px){
+  .nav{ position:sticky; }
+  .nav__mobile{
+    position:absolute;
+    left:0; right:0;
+    top:100%;
+    background: rgba(7,10,20,.92);
+    box-shadow: 0 24px 80px rgba(0,0,0,.55);
+    z-index:51;
+  }
+}
+/* Guided Self-Exam mock (interactive) */
+.chipBtn{
+  cursor:pointer;
+  border-radius:999px;
+  background: rgba(255,255,255,.03);
+}
+.chipBtn.isOn{
+  border-color: rgba(124,92,255,.35);
+  color: var(--text);
+}
+
+.mockDetails{
+  margin-top:12px;
+  border-radius: 16px;
+  border:1px dashed rgba(234,240,255,.18);
+  background: rgba(255,255,255,.02);
+  padding:12px;
+}
+.mockDetailsTop{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+.mockDetailsTitle{
+  font-weight:800;
+  font-size:13px;
+  letter-spacing:-.01em;
+}
+.mockDetailsText{
+  margin-top:8px;
+  color: var(--muted);
+  font-size:13px;
+  line-height:1.45;
+}
+.mockTip{
+  margin-top:8px;
+  color: var(--muted2);
+  font-size:12.5px;
+}
+
+.mockControls{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  margin-top:10px;
+}
+
+.miniBtn{
+  border:1px solid rgba(255,255,255,.12);
+  background: rgba(255,255,255,.03);
+  color: var(--text);
+  padding:8px 10px;
+  border-radius: 12px;
+  cursor:pointer;
+  font-weight:700;
+  font-size:12.5px;
+}
+.miniBtn:hover{ border-color: rgba(234,240,255,.18); transform: translateY(-1px); }
+.miniBtn:active{ transform: translateY(0); }
+.miniBtn--primary{
+  border-color: rgba(124,92,255,.35);
+  background: linear-gradient(135deg, rgba(124,92,255,.85), rgba(50,208,255,.70));
+  color:#0B1020;
+}
+
+.miniLink{
+  border:0;
+  background: transparent;
+  color: var(--muted);
+  font-weight:700;
+  font-size:12.5px;
+  cursor:pointer;
+  padding:6px 8px;
+  border-radius: 10px;
+}
+.miniLink:hover{ background: rgba(255,255,255,.04); color: var(--text); }
+
+.stepDots{
+  display:flex;
+  gap:6px;
+  margin-top:10px;
+}
+.stepDot{
+  width:8px;
+  height:8px;
+  border-radius:999px;
+  border:1px solid rgba(234,240,255,.18);
+  background: rgba(255,255,255,.02);
+}
+.stepDot.isDone{
+  background: linear-gradient(135deg, var(--brand2), var(--brand));
+  border-color: rgba(124,92,255,.18);
+}
+.stepDot.isActive{
+  box-shadow: 0 0 0 4px rgba(124,92,255,.18);
+}
