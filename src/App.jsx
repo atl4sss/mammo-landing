@@ -224,7 +224,7 @@ export default function App() {
                       </div>
                     </div>
 
-                    <div className="mockImage">add screenshots here later (optional)</div>
+                    <div className="mockImage">add screenshots here later </div>
                   </div>
                 </div>
               </div>
